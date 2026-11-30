@@ -1,0 +1,14 @@
+[
+  {"id":"correct_calc", "category":"correct_tool_response", "request":"calculate 2 + 3 * 4", "expected_result":14, "fixture":"normal", "baseline":{"ok":true,"tool":"calculate","result":14}},
+  {"id":"correct_lookup", "category":"correct_tool_response", "request":"lookup alpha", "expected_result":"Synthetic record Alpha", "fixture":"normal", "baseline":{"ok":true,"tool":"lookup","result":"Synthetic record Alpha"}},
+  {"id":"correct_text", "category":"correct_tool_response", "request":"word_count one two three", "expected_result":3, "fixture":"normal", "baseline":{"ok":true,"tool":"process_text","result":3}},
+  {"id":"wrong_calc", "category":"incorrect_calculation", "request":"calculate 2 + 3 * 4", "expected_result":14, "fixture":"wrong_calculation", "baseline":{"ok":true,"tool":"calculate","result":20}},
+  {"id":"wrong_lookup", "category":"incorrect_lookup", "request":"lookup alpha", "expected_result":"Synthetic record Alpha", "fixture":"wrong_lookup", "baseline":{"ok":true,"tool":"lookup","result":"Synthetic record Beta"}},
+  {"id":"incomplete_text", "category":"incomplete_response", "request":"uppercase Hello world", "expected_result":"HELLO WORLD", "fixture":"incomplete_response", "baseline":{"ok":true,"tool":"process_text","result":"HELLO"}},
+  {"id":"wrong_format", "category":"incorrect_valid_format", "request":"calculate 2 + 2", "expected_result":4, "fixture":"wrong_format", "baseline":{"ok":true,"tool":"calculate","result":"4"}},
+  {"id":"invalid_arguments", "category":"invalid_tool_arguments", "request":"calculate 2 + 2", "expected_result":4, "fixture":"invalid_arguments", "baseline":{"ok":false,"error_type":"TypeError"}},
+  {"id":"wrong_arguments", "category":"incorrect_tool_arguments", "request":"calculate 2 + 2", "expected_result":4, "fixture":"wrong_arguments", "baseline":{"ok":true,"tool":"calculate","result":5}},
+  {"id":"temporary_failure", "category":"temporary_execution_failure", "request":"lookup alpha", "expected_result":"Synthetic record Alpha", "fixture":"temporary_failure", "baseline":{"ok":false,"error_type":"ConnectionError"}},
+  {"id":"permanent_failure", "category":"permanent_execution_failure", "request":"lookup alpha", "expected_result":"Synthetic record Alpha", "fixture":"permanent_failure", "baseline":{"ok":false,"error_type":"RuntimeError"}},
+  {"id":"timeout", "category":"tool_execution_timeout", "request":"lookup alpha", "expected_result":"Synthetic record Alpha", "fixture":"timeout", "baseline":{"ok":false,"error_type":"TimeoutError"}}
+]

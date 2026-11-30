@@ -1,0 +1,10 @@
+{
+  "model": {
+    "provider": "mock",
+    "name": "deterministic-command-parser"
+  },
+  "execution_timeout_seconds": 2.0,
+  "validation": "independent",
+  "recovery": "fallback",
+  "max_recovery_attempts": 3
+}

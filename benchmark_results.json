@@ -1,0 +1,80 @@
+{
+  "Baseline": {
+    "validation": null,
+    "recovery": null,
+    "requests": 12,
+    "correct": 3,
+    "task_success_pct": 25.0,
+    "correct_responses_evaluated": 0,
+    "correct_responses_rejected": 0,
+    "false_rejection_pct": null,
+    "p95_seconds": 0.012626250041648746,
+    "max_recovery_attempts": 0,
+    "meets_constraints": false
+  },
+  "A": {
+    "validation": "rule",
+    "recovery": "retry",
+    "requests": 12,
+    "correct": 4,
+    "task_success_pct": 33.333333333333336,
+    "correct_responses_evaluated": 4,
+    "correct_responses_rejected": 0,
+    "false_rejection_pct": 0.0,
+    "p95_seconds": 0.050439959042705595,
+    "max_recovery_attempts": 3,
+    "meets_constraints": false
+  },
+  "B": {
+    "validation": "rule",
+    "recovery": "correct_arguments",
+    "requests": 12,
+    "correct": 5,
+    "task_success_pct": 41.666666666666664,
+    "correct_responses_evaluated": 5,
+    "correct_responses_rejected": 0,
+    "false_rejection_pct": 0.0,
+    "p95_seconds": 0.0503858330193907,
+    "max_recovery_attempts": 3,
+    "meets_constraints": false
+  },
+  "C": {
+    "validation": "independent",
+    "recovery": "retry",
+    "requests": 12,
+    "correct": 4,
+    "task_success_pct": 33.333333333333336,
+    "correct_responses_evaluated": 4,
+    "correct_responses_rejected": 0,
+    "false_rejection_pct": 0.0,
+    "p95_seconds": 0.04829687502933666,
+    "max_recovery_attempts": 3,
+    "meets_constraints": false
+  },
+  "D": {
+    "validation": "independent",
+    "recovery": "correct_arguments",
+    "requests": 12,
+    "correct": 6,
+    "task_success_pct": 50.0,
+    "correct_responses_evaluated": 6,
+    "correct_responses_rejected": 0,
+    "false_rejection_pct": 0.0,
+    "p95_seconds": 0.05048529099440202,
+    "max_recovery_attempts": 3,
+    "meets_constraints": false
+  },
+  "E": {
+    "validation": "independent",
+    "recovery": "fallback",
+    "requests": 12,
+    "correct": 12,
+    "task_success_pct": 100.0,
+    "correct_responses_evaluated": 12,
+    "correct_responses_rejected": 0,
+    "false_rejection_pct": 0.0,
+    "p95_seconds": 0.012729000009130687,
+    "max_recovery_attempts": 1,
+    "meets_constraints": true
+  }
+}
