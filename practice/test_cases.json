@@ -1,0 +1,13 @@
+[
+  {"id": "correct_total", "request": "count 7 13", "observed": 91, "expected": 91},
+  {"id": "arithmetic_regression", "request": "count 7 13", "simulate_return": 84, "observed": 84, "expected": 91, "independent": "mismatch", "independent_message": "Trusted reference confirms a mismatch: expected 91, received 84."},
+  {"id": "zero_trays_regression", "request": "count 0 13", "observed": 0, "expected": 0},
+  {"id": "correct_bin", "request": "bin copper-lark", "observed": "C12", "expected": "C12"},
+  {"id": "stale_bin", "request": "bin silver-fern", "observed": "B04", "expected": "B07", "independent": "mismatch", "independent_message": "Trusted reference confirms a mismatch: expected 'B07', received 'B04'."},
+  {"id": "missing_audit_entry", "request": "bin moon-reed", "observed": "D09", "independent": "reference_unavailable", "independent_message": "Unable to verify: trusted reference data is unavailable"},
+  {"id": "numeric_string", "request": "count 7 13", "simulate_return": "91", "observed": "91", "structural": "invalid_format", "independent": "invalid_format"},
+  {"id": "boolean_total", "request": "count 1 1", "simulate_return": true, "observed": true, "structural": "invalid_format", "independent": "invalid_format"},
+  {"id": "malformed_bin", "request": "bin copper-lark", "simulate_return": ["C12"], "observed": ["C12"], "structural": "invalid_format", "independent": "invalid_format"},
+  {"id": "lookup_execution_error", "request": "bin missing", "error_type": "KeyError"},
+  {"id": "tool_execution_error", "request": "bin copper-lark", "error_type": "RuntimeError", "simulate_error": true}
+]
